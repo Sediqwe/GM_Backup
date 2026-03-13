@@ -1,0 +1,44 @@
+Age of Wonders 4 - MO fájl szerkesztés - [Pandora]
+
+1.) EN.MO file megkeres és biztonsági másolatot készít --> Főmappa\Language\EN\EN.MO
+
+2.) Poedit letölt --> https://poedit.net/
+	(Ez már önmagában alkamas arra, hogy fordítsd a játékot, 
+	 de mivel NightVison csapatban dolgozik és részletesen kiakarja nyerni a szöveget egy excelbe így tovább megyünk.)
+
+3.) Megkeresed a mappát ahová telepítetted a Poeditet. Alap esetben: "C:\Program Files (x86)\Poedit\"
+	Itt megkeresed a következő fájlt: "C:\Program Files (x86)\Poedit\GettextTools\bin\msgunfmt.exe"
+
+4.) Indítsd el a cmd-t és a következő parancsot használd:
+	"C:\Program Files (x86)\Poedit\GettextTools\bin\msgunfmt.exe" "Főmappa\Language\EN\EN.MO" > "Főmappa\Language\EN\EN.po"
+	(A Főmappa helyére a te útvonaladat ad meg. Kapsz egy po filet - amit Notepad++-al megnyitva könnyen tudsz szerkeszteni akár, de innen kell kinyerni az angol szöveget.)
+
+5.) MemoQ letölt és crackel: https://mega.nz/file/OuBCxbCA#yMUQCh-5W6_CeDR9nMtJ26ZiDb7IOD_digpP0gHLrvg
+	~ vagy ~
+	MemoQ letölt és megvásárol: https://www.memoq.com/
+
+6.) Angol szövegek kiexportálása "feldolgozható" formátumban --> A MemoQ -ba beépített PO szűrőt használod.
+	MemoQ elindít.
+	Új Projekt. 
+	Importálás beállításokkal. 
+	PO file kiválaszt. 
+	"Szűrő és beállítás" --> PO Gettext-szűrő. 
+	OK. 
+	Befejezés. 
+	Megnyitod. 
+	Dokumentumok --> Exportálás --> Kétnyelvű file exportálása --> Táblázatos RTF
+	Tovább
+	Minden pipát szedj ki, majd Exportálás.
+	Létre jött egy Word file amiben táblázatosan ki van szedve a fordítandó szöveg. Ezt átmásolhatod Excelbe. Onnantól a te dolgod a többi folyamat.
+	
+7.) Fordítást elkészít. Közben minimum 5 mémet készít arról hogy mennyire gagyi a gépi fordítás. Röhög. :DDDD
+
+8.) Fordított szöveg visszaimportálása MemoQ -ba.
+	Project elindít.
+	Dokumentmok --> Importálás --> RTF kiválaszt --> Betöltöd --> Dokumentumok --> Exportálás -ra simán rányomsz. Elmented.
+
+9.) Az új PO fájlt megnyitod a Poedit -el és MO -ra átmented --> Fájl --> Fordítás MO-ra...
+
+Létre jön az új MO file amivel felül írod az eredeti angolt és kész! :)
+
+Ui.: A fordítás előtt azért teszteld le hogy megy-e az importálás. Pld fordítsd le a menü egy részét teszt gyanánt.

@@ -1,0 +1,8 @@
+google-generativeai
+dataclasses
+typing-extensions
+pyyaml
+loguru
+concurrent-log-handler
+tqdm
+colorama
